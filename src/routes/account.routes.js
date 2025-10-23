@@ -30,4 +30,4 @@ router.get("/balance/:accountId", authMiddleware.authMiddleware, accountControll
 
 
 
-module.exports = router
+module.exports = router;
